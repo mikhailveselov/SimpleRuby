@@ -1,3 +1,4 @@
+puts "This program is saved on GitHub!"
 puts "What is your name?"
 print "> "
 name = gets.chomp
